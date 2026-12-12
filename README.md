@@ -28,9 +28,8 @@ This tutorial outlines the post-install configuration of the open-source help de
 
 <h3>1. Agent Panel vs Admin Panel</h3>
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="osTicket Admin Panel"/>
+<img src="images/01-admin-panel.png" height="80%" width="80%" alt="osTicket Admin Panel system settings, version 1.15.8"/>
 </p>
-<!-- SCREENSHOT TO ADD: the osTicket Admin Panel -->
 <p>
 I logged in at <code>http://localhost/osTicket/scp/login.php</code>. osTicket has two views: the <b>Agent Panel</b>, where help desk staff work tickets, and the <b>Admin Panel</b>, where the system is configured. Most of the setup below happens in the Admin Panel.
 </p>
@@ -38,9 +37,9 @@ I logged in at <code>http://localhost/osTicket/scp/login.php</code>. osTicket ha
 
 <h3>2. Roles, Departments and Teams</h3>
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Roles, departments and teams"/>
+<img src="images/02-roles.png" height="80%" width="80%" alt="osTicket roles including Supreme Admin"/>
+<img src="images/02-departments.png" height="80%" width="80%" alt="osTicket departments: Support and SysAdmins"/>
 </p>
-<!-- SCREENSHOT TO ADD: the Departments list showing SysAdmins -->
 <p>
 Under Admin Panel → Agents, I created a <b>Supreme Admin</b> role to group permissions, a <b>SysAdmins</b> department to control which agents can see which tickets, and an <b>Online Banking</b> team that pulls agents from different departments together.
 </p>
@@ -48,9 +47,8 @@ Under Admin Panel → Agents, I created a <b>Supreme Admin</b> role to group per
 
 <h3>3. Require registration to create tickets</h3>
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="User settings"/>
+<img src="images/03-user-settings.png" height="80%" width="80%" alt="User Settings with registration required to create tickets"/>
 </p>
-<!-- SCREENSHOT TO ADD: Admin Panel > Settings > User Settings -->
 <p>
 In Admin Panel → Settings → User Settings, I unchecked the option that lets unregistered users create tickets, so users must register and log in first.
 </p>
@@ -58,9 +56,8 @@ In Admin Panel → Settings → User Settings, I unchecked the option that lets 
 
 <h3>4. Agents and Users</h3>
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Agents and users"/>
+<img src="images/04-agents.png" height="80%" width="80%" alt="Agents list showing Jane in SysAdmins and John in Support"/>
 </p>
-<!-- SCREENSHOT TO ADD: the Agents list showing Jane and John -->
 <p>
 I added two agents (the help desk workers): <b>Jane</b> in SysAdmins and <b>John</b> in Support. From the Agent Panel I also added two users (the customers who submit tickets): <b>Karen</b> and <b>Ken</b>.
 </p>
@@ -68,9 +65,8 @@ I added two agents (the help desk workers): <b>Jane</b> in SysAdmins and <b>John
 
 <h3>5. Service Level Agreements (SLAs)</h3>
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="SLA plans"/>
+<img src="images/05-slas.png" height="80%" width="80%" alt="SLA plans Sev-A, Sev-B and Sev-C"/>
 </p>
-<!-- SCREENSHOT TO ADD: Admin Panel > Manage > SLA showing Sev-A, Sev-B, Sev-C -->
 <p>
 SLAs set how quickly a ticket must be handled. Under Admin Panel → Manage → SLA, I created:
 </p>
@@ -83,9 +79,8 @@ SLAs set how quickly a ticket must be handled. Under Admin Panel → Manage → 
 
 <h3>6. Help Topics</h3>
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Help topics"/>
+<img src="images/06-help-topics.png" height="80%" width="80%" alt="Help topics list"/>
 </p>
-<!-- SCREENSHOT TO ADD: Admin Panel > Manage > Help Topics list -->
 <p>
 Help Topics are the categories users pick from when they open a ticket. Under Admin Panel → Manage → Help Topics, I added Business Critical Outage, Personal Computer Issues, Equipment Request, Password Reset and Other.
 </p>
